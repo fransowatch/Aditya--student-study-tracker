@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Study Tracker</title>
+</head>
+
+<body>
+
+  <!-- navbar -->
+  <div id="navbar">
+    <button class="button" onclick="goHome()">Home</button>
+    <button class="button" onclick="goTasks()">Tasks</button>
+    <button class="button" onclick="goAchievements()">Achievements</button>
+  </div>
+
+  <!-- welcome screen -->
+  <div id="welcome-screen">
+    <h1>welcome To Your Time Manager!</h1>
+    <p>Track your tasks, focus time, and progress</p>
+  </div>
+
+  <!-- tasks pane -->
+  <div id="tasks-pane">
+
+    <h1>Tasks Pane</h1>
+    <div id="tasks">
+      <input id="input" placeholder="Enter task name">
+      <button onclick="add()" id="add">Add Task</button>
+      <button onclick="openTimer()" id="clock-btn">⏱</button>
+    </div>
+
+    <!-- hidden buttons -->
+    <div id="hidden">
+      <h4>Choose any one:</h4>
+      <div class="category-buttons">
+        <button onclick="createTask('test')" id="test">Test</button>
+        <button onclick="createTask('assignment')" id="assignment">Assignment/project</button>
+        <button onclick="createTask('homework')" id="homework">HomeWork</button>
+        <button id="cross" onclick="cross()">❌</button>
+      </div>
+    </div>
+
+    <!-- hidden-timer -->
+    <div id="timer">
+      <h3>Study Timer</h3>
+      <p id="display">00:00</p>
+      <div class="timer-buttons">
+        <button onclick="startTimer()">Start</button>
+        <button onclick="stopTimer()">Stop</button>
+        <button onclick="closeTimer()">Close</button>
+      </div>
+    </div>
+
+    <!-- tasks -->
+    <div id="lists"></div>
+  </div>
+
+  <!-- achievements -->
+  <div id="achievements">
+    <div id="completed">
+      <div id="completed-heading">
+        <h2>Completed Tasks</h2>
+      </div>
+    </div>
+
+    <div id="study-hours">
+      <div id="study-hours-heading">
+        <h2>Study Hours</h2>
+      </div>
+    </div>
+  </div>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js"></script>
+</body>
+
+</html>
